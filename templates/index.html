@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Command Terminal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Python Command Terminal</h1>
+            <div class="system-info">
+                <button id="refresh-system-info">Refresh System Info</button>
+                <div id="system-info-display"></div>
+            </div>
+        </header>
+        
+        <div class="terminal">
+            <div class="terminal-header">
+                <span>Terminal</span>
+                <span class="current-dir" id="current-dir">/</span>
+            </div>
+            <div class="terminal-body" id="terminal-output">
+                <div class="welcome-message">
+                    <p>Welcome to Python Command Terminal</p>
+                    <p>Type 'help' for available commands or use natural language like "create a folder called test"</p>
+                </div>
+            </div>
+            <div class="terminal-input">
+                <span class="prompt" id="prompt">$</span>
+                <input type="text" id="command-input" autocomplete="off" autofocus placeholder="Type a command...">
+            </div>
+        </div>
+        
+        <div class="help-section">
+            <h3>Available Commands</h3>
+            <div class="commands-list">
+                <div class="command-group">
+                    <h4>File Operations</h4>
+                    <p>ls, cd, pwd, mkdir, rm, cp, mv, cat</p>
+                </div>
+                <div class="command-group">
+                    <h4>System Info</h4>
+                    <p>system-info</p>
+                </div>
+                <div class="command-group">
+                    <h4>Natural Language</h4>
+                    <p>"create a folder called test"</p>
+                    <p>"list files in documents"</p>
+                    <p>"show system info"</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
